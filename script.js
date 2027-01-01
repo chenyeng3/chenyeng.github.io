@@ -1,0 +1,1 @@
+const q=document.querySelector('#search');if(q)q.addEventListener('input',()=>document.querySelectorAll('.publication').forEach(e=>e.hidden=!e.textContent.toLowerCase().includes(q.value.toLowerCase())));
